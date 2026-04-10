@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# Navigate to the project folder
+cd /home/pi/workspace/rover/pi/
+
+# Run the server script and log everything to a file for debugging
+ruby server.rb 2>&1 | tee log
